@@ -1,0 +1,14 @@
+# Artefatos de compilação ESP-IDF (em firmware/ e tests/*)
+**/build/
+**/managed_components/
+**/dependencies.lock
+
+# sdkconfig local (versione apenas sdkconfig.defaults)
+**/sdkconfig
+**/sdkconfig.old
+
+# IDE e sistema
+.vscode/
+*.swp
+.DS_Store
+
